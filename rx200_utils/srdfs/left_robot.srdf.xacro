@@ -67,7 +67,7 @@
     </group_state>
     <!--NEW STATES FOR STUDY-->
     <group_state name="intermAlign" group="interbotix_arm">
-        <joint name="elbow" value="0.8375535607337952" />
+        <joint name="elbow" value="-0.261799" />
         <joint name="shoulder" value="0.03834952041506767" />
         <joint name="waist" value="1.0507768392562866" />
         <joint name="wrist_angle" value="1.366776943206787" />
@@ -75,19 +75,19 @@
     </group_state>
 
      <group_state name="Obj1align" group="interbotix_arm">
-        <joint name="elbow" value="0.8375535607337952" />
-        <joint name="shoulder" value="-0.5921165943145752" />
-        <joint name="waist" value="1.3790488243103027" />
-        <joint name="wrist_angle" value="1.2686021327972412" />
-        <joint name="wrist_rotate" value="1.4081944227218628" />
+        <joint name="elbow" value="0.733038" />
+        <joint name="shoulder" value="-0.628318" />
+        <joint name="waist" value="1.41372" />
+        <joint name="wrist_angle" value="1.44862" />
+        <joint name="wrist_rotate" value="1.44862" />
     </group_state>
 
     <group_state name="Obj1" group="interbotix_arm">
-        <joint name="elbow" value="1.0615147352218628" />
-        <joint name="shoulder" value="-0.36968937516212463" />
-        <joint name="waist" value="1.3775148391723633" />
-        <joint name="wrist_angle" value="0.8298836350440979" />
-        <joint name="wrist_rotate" value="1.4035924673080444" />
+        <joint name="elbow" value="1.0821" />
+        <joint name="shoulder" value="-0.366529" />
+        <joint name="waist" value="1.41372" />
+        <joint name="wrist_angle" value="0.837757" />
+        <joint name="wrist_rotate" value="1.44862" />
     </group_state>
 
      <group_state name="Obj2align" group="interbotix_arm">
@@ -125,52 +125,52 @@
     
 
     <group_state name="goal1align" group="interbotix_arm">
-        <joint name="elbow" value="0.35895150899887085" />
-        <joint name="shoulder" value="-0.2485048919916153" />
-        <joint name="waist" value="0.6550098061561584" />
-        <joint name="wrist_angle" value="1.5217089653015137" />
-        <joint name="wrist_rotate" value="0.5660389065742493" />        
+        <joint name="elbow" value="0.506145" />
+        <joint name="shoulder" value="-0.261799" />
+        <joint name="waist" value="0.575958" />
+        <joint name="wrist_angle" value="1.39626" />
+        <joint name="wrist_rotate" value="0.575958" />     
     </group_state>
 
     <group_state name="goal1" group="interbotix_arm">
-        <joint name="elbow" value="0.7102331519126892" />
-        <joint name="shoulder" value="-0.07669904083013535" />
-        <joint name="waist" value="0.6427379846572876"/>
-        <joint name="wrist_angle" value="0.9572040438652039" />
-        <joint name="wrist_rotate" value="0.5675728917121887" />     
+        <joint name="elbow" value="0.7677944" />
+        <joint name="shoulder" value="-0.122173" />
+        <joint name="waist" value="0.575958" />
+        <joint name="wrist_angle" value="0.977384" />
+        <joint name="wrist_rotate" value="0.575958" />  
     </group_state>
 
    <group_state name="goal2align" group="interbotix_arm">
-        <joint name="elbow" value="-0.157079632679" />
-        <joint name="shoulder" value="0.13962634016" />
-        <joint name="waist" value="0.925024503557" />
-        <joint name="wrist_angle" value="1.65806278939" />
-        <joint name="wrist_rotate" value="0.977384381117" />
+        <joint name="elbow" value="0.139626" />
+        <joint name="shoulder" value="0.122173" />
+        <joint name="waist" value="0.90757" />
+        <joint name="wrist_angle" value="1.37881" />
+        <joint name="wrist_rotate" value="1.01229" />
     </group_state>
 
     <group_state name="goal2" group="interbotix_arm">
-        <joint name="elbow" value="0.261799387799" />
-        <joint name="shoulder" value="0.226892802759" />
-        <joint name="waist" value="0.925024503557" />
-        <joint name="wrist_angle" value="1.15191730632" />
-        <joint name="wrist_rotate" value="0.977384381117" />
+        <joint name="elbow" value="0.296706" />
+        <joint name="shoulder" value="0.209439" />
+        <joint name="waist" value="0.90757" />
+        <joint name="wrist_angle" value="1.13446" />
+        <joint name="wrist_rotate" value="1.01229" />
     </group_state>
 
 
     <group_state name="goal3align" group="interbotix_arm">
-        <joint name="elbow" value="-1.11701072128" />
-        <joint name="shoulder" value="0.767944870878" />
-        <joint name="waist" value="1.06465084372" />
-        <joint name="wrist_angle" value="1.86750229963" />
-        <joint name="wrist_rotate" value="1.02974425868" />    
+        <joint name="elbow" value="-0.628318" />
+        <joint name="shoulder" value="0.541052" />
+        <joint name="waist" value="1.02974" />
+        <joint name="wrist_angle" value="1.6057" />
+        <joint name="wrist_rotate" value="1.06465" />    
     </group_state>
 
     <group_state name="goal3" group="interbotix_arm">
-        <joint name="elbow" value="-0.645771823238" />
-        <joint name="shoulder" value="0.733038285838" />
-        <joint name="waist" value="1.0645827054977417" />
-        <joint name="wrist_angle" value="1.51843644924" />
-        <joint name="wrist_rotate" value="1.02974425868" />    
+        <joint name="elbow" value="-0.383972" />
+        <joint name="shoulder" value="0.593411" />
+        <joint name="waist" value="1.02974" />
+        <joint name="wrist_angle" value="1.309" />
+        <joint name="wrist_rotate" value="1.06465" />    
     </group_state>
 
 
